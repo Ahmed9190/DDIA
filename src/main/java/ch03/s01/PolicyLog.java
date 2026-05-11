@@ -1,10 +1,10 @@
+package ch03.s01;
 import java.io.IOException;
 import java.nio.file.*;
 import java.util.*;
 
 public class PolicyLog {
-  private final Path logFile = Paths.get(System.getProperty("user.dir"), "chapter-3",
-      "1.1-the-log-that-survives-a-crash", "policy.log");
+  private final Path logFile = Paths.get("policy.log");
   private final Map<String, String> index = new HashMap<>();
 
   public void append(String policyId, String json) throws IOException {

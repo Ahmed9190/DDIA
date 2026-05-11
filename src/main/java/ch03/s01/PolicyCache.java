@@ -1,3 +1,4 @@
+package ch03.s01;
 import java.util.HashMap;
 import java.util.Map;
 
